@@ -1,4 +1,22 @@
-# DilaPick-LDR: minimal reproducibility release
+# DilaPick-LDR
+
+**Logit-Domain Reconstruction for Precise Seismic Phase Picking on Coarse Temporal Grids**
+
+## Reproduce arrival-time comparisons
+
+[Coarse-grid evidence and instructions](reconstruction/README.md) · [v1.2.0 release](https://github.com/moonhjq-svg/dilapick-ldr/releases/tag/v1.2.0)
+
+With Python and NumPy installed, run from the repository root:
+
+```sh
+python reconstruction/verify.py
+```
+
+The evidence covers the native LEQNet-V2B grid, the DilaPick decoder-resolution series and the follow-up comparison without the shallow path. Prediction offsets and reporting decisions are paired across 39 fits. This check is independent of the original benchmark below.
+
+[Earlier DilaPick analyses (v1.1.0)](https://github.com/moonhjq-svg/dilapick-ldr/releases/tag/v1.1.0) · [Original inference release (v1.0.0)](https://github.com/moonhjq-svg/dilapick-ldr/releases/tag/v1.0.0)
+
+## Original frozen inference release
 
 This repository provides the four recovery configurations used in Table I of the
 2026-10-08 manuscript: DilaPick (internal reference), DilaPick-LDR (`LDR`), Linear,
