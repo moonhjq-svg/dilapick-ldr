@@ -12,8 +12,11 @@ release. It does not replace upstream dataset terms or dependency licenses.
 | SeisBench | Dataset-format provenance; not vendored or required by the demo; https://github.com/seisbench/seisbench |
 | Dense upsampling convolution / subpixel rearrangement | Prior mechanism acknowledged in the manuscript; no TuSimple source files are bundled |
 
-PhaseNet, EQTransformer, LFTNet-inspired and LEQNet-V2B implementations and weights
-are not bundled. No license grant is made for those external implementations.
+The LEQNet-V2B files in reproduction/ are the study's PyTorch adaptation
+of the recipe described by Lim et al. (2022), doi:10.3389/feart.2022.848237.
+No upstream LEQNet source or weights are distributed. PhaseNet, EQTransformer
+and LFTNet-inspired models and weights are excluded. External implementations
+remain subject to their own licences.
 Frozen split metadata retains dataset identifiers and arrival annotations; attribution
 and applicable source-data terms remain in force. Checkpoint tensors and prediction
 records are author-generated research artifacts provided with this release under

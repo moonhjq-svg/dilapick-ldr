@@ -4,3 +4,5 @@ __pycache__/
 outputs/
 *.hdf5
 *.h5
+
+local_runs/

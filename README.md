@@ -2,6 +2,14 @@
 
 **Logit-Domain Reconstruction for Precise Seismic Phase Picking on Coarse Temporal Grids**
 
+## Study code and Table 2
+
+[LEQNet-V2B model, training and evaluation](reproduction/README.md) · [Table 2 protocol and thresholds](reproduction/TABLE2.md)
+
+Run `python reproduction/table2.py` to recompute the seven F1 pairs and median
+latencies from aggregate counts and individual timings. Run
+`python reproduction/run.py smoke` to check the three LEQNet-V2B variants.
+
 ## Reproduce arrival-time comparisons
 
 [Coarse-grid evidence and instructions](reconstruction/README.md) · [v1.2.0 release](https://github.com/moonhjq-svg/dilapick-ldr/releases/tag/v1.2.0)

@@ -1,0 +1,8 @@
+model,parameters,p_threshold,p_hits,p_event_reports,p_noise_reports,s_threshold,s_hits,s_event_reports,s_noise_reports
+PhaseNet,268443,0.35,4946,4988,11,0.4,4863,4975,49
+EQTransformer,376935,0.05,4869,4965,17,0.1,4783,4929,9
+LFTNet-inspired,65347,0.2,4828,4963,47,0.3,4669,4853,26
+DilaPick Original,52491,0.4,4921,4991,1,0.2,4817,4978,8
+DilaPick-LDR,43356,0.2,4931,4998,4,0.2,4804,4965,7
+LEQNet-V2B Original,89671,0.3,4895,4991,8,0.15,4786,4949,7
+LEQNet-V2B-LDR,91318,0.15,4891,4999,13,0.15,4793,4961,7
